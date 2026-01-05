@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfiWay | Кибер-профориентация</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Exo+2:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔮</text></svg>">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <div class="cyber-bg" id="cyberBg">
+        <div class="grid-pattern"></div>
+        <div class="floating-orbs">
+            <div class="floating-orb orb-1"></div>
+            <div class="floating-orb orb-2"></div>
+            <div class="floating-orb orb-3"></div>
+            <div class="floating-orb orb-4"></div>
+        </div>
+        <div class="particles-container"></div>
+        <div class="connection-lines"></div>
+    </div>
+    <div class="scanlines"></div>
+
+    <!-- Шапка сайта -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <h1 class="logo-text">Profi<span class="accent-text">Way</span></h1>
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item active" data-section="home">
+                        <i class="fas fa-home"></i>
+                        <span>Главная</span>
+                    </li>
+                    <li class="nav-item" data-section="professions">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Профессии</span>
+                    </li>
+                    <li class="nav-item" data-section="test">
+                        <i class="fas fa-brain"></i>
+                        <span>Тест</span>
+                    </li>
+                    <li class="nav-item" data-section="faq">
+                        <i class="fas fa-question-circle"></i>
+                        <span>FAQ</span>
+                    </li>
+                    <li class="nav-item" data-section="resources">
+                        <i class="fas fa-book"></i>
+                        <span>Ресурсы</span>
+                    </li>
+                </ul>
+            </nav>
+            
+            <button class="sound-toggle" id="soundToggle">
+                <i class="fas fa-volume-up"></i>
+                <span id="soundText">Звук</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+        <!-- Герой-секция -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-tagline">
+                            <span class="tagline-text">НЕЙРОНАВИГАТОР БУДУЩЕГО</span>
+                            <div class="tagline-line"></div>
+                        </div>
+                        <h2 class="hero-title">
+                            <span class="gradient-text">Найди свой путь</span>
+                            <span class="hero-subtitle">в мире кибер-профессий</span>
+                        </h2>
+                        <p class="hero-description">
+                            Профориентационный тест нового поколения. Анализируем твои паттерны мышления, 
+                            когнитивные способности и цифровые следы для определения идеальной профессии 
+                            в технологичном мире 2030-х.
+                        </p>
+                        <div class="hero-actions">
+                            <button class="start-btn" id="startTestBtn">
+                                <span class="btn-text">Начать анализ</span>
+                                <div class="btn-icon">
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </button>
+                            <a href="#professions" class="secondary-btn">
+                                <i class="fas fa-eye"></i>
+                                <span>Обзор профессий</span>
+                            </a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <span class="stat-number">40</span>
+                                <span class="stat-text">вопросов</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <span class="stat-number">4</span>
+                                <span class="stat-text">архетипа</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <span class="stat-number">20+</span>
+                                <span class="stat-text">профессий</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-cube">
+                            <div class="cube-face front">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="cube-face back">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="cube-face right">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="cube-face left">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="cube-face top">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <div class="cube-face bottom">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-element el-1">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div class="floating-element el-2">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="floating-element el-3">
+                                <i class="fas fa-vr-cardboard"></i>
+                            </div>
+                            <div class="floating-element el-4">
+                                <i class="fas fa-dna"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция профессий -->
+        <section class="professions-section" id="professions">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Профессии <span class="accent-text">будущего</span></h2>
+                    <p class="section-subtitle">Топ-10 киберпрофессий, которые будут востребованы в ближайшие 10 лет</p>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="professions-grid" id="professionsGrid">
+                    <!-- Профессии добавляются через JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно профессии -->
+        <div class="modal-overlay" id="professionModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                    <button class="close-modal" id="closeModalBtn">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Контент модального окна добавляется через JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Секция FAQ -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Частые <span class="accent-text">вопросы</span></h2>
+                    <p class="section-subtitle">Всё, что нужно знать о тесте и платформе</p>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="faq-grid">
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <h3>Как работает нейронный тест?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Тест анализирует 4 ключевых кибер-архетипа личности через 40 вопросов. Используем алгоритмы машинного обучения для определения ваших сильных сторон и профессиональных склонностей.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <h3>Сколько времени занимает прохождение?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>В среднем тест занимает 15-20 минут. Мы рекомендуем отвечать быстро и интуитивно - первые реакции часто самые точные. Можно сохранить прогресс и продолжить позже.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <h3>Можно ли пройти тест несколько раз?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, тест можно проходить неограниченное количество раз. Однако для точных результатов рекомендуем делать перерыв 2-3 недели между прохождениями.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <div class="faq-question">
+                            <h3>Как используются мои данные?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Все ответы анонимизируются и используются только для формирования вашего психологического профиля. Мы не передаем данные третьим лицам.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция ресурсов -->
+        <section class="resources-section" id="resources">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Полезные <span class="accent-text">ресурсы</span></h2>
+                    <p class="section-subtitle">Материалы для углубленного изучения профессий будущего</p>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="resources-grid">
+                    <a href="https://www.coursera.org/" target="_blank" class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Онлайн-курсы</h3>
+                        <p>Курсы от ведущих университетов по AI, Data Science, кибербезопасности и другим технологиям будущего.</p>
+                        <span class="resource-link">Смотреть курсы <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    
+                    <a href="https://medium.com/" target="_blank" class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <h3>Исследования</h3>
+                        <p>Актуальные исследования рынка труда, анализ трендов и интервью с экспертами индустрии.</p>
+                        <span class="resource-link">Читать статьи <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    
+                    <a href="https://career.habr.com/" target="_blank" class="resource-card">
+                        <div class="resource-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Карьера</h3>
+                        <p>Консультации с карьерными коучами, подготовка резюме и подготовка к собеседованиям.</p>
+                        <span class="resource-link">Начать карьеру <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Тест -->
+        <div class="test-overlay" id="testOverlay">
+            <div class="test-container">
+                <div class="test-header">
+                    <div class="test-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="progress-text">
+                            <span id="progressPercent">0%</span>
+                            <span id="progressCounter">0/40</span>
+                        </div>
+                    </div>
+                    <button class="close-test" id="closeTestBtn">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="test-content">
+                    <div class="question-container active" id="questionContainer">
+                        <!-- Вопросы добавляются через JS -->
+                    </div>
+                    
+                    <div class="result-container" id="resultContainer">
+                        <!-- Результаты теста отображаются здесь -->
+                    </div>
+                </div>
+                
+                <div class="test-controls">
+                    <div class="hotkeys-info">
+                        <span>Горячие клавиши:</span>
+                        <kbd>1-4</kbd> <span>Ответы</span>
+                        <kbd>ESC</kbd> <span>Выход</span>
+                        <kbd>M</kbd> <span>Звук</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <h2 class="logo-text">Profi<span class="accent-text">Way</span></h2>
+                    </div>
+                    <p class="footer-slogan">Твой путь в профессию будущего начинается здесь</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#professions">Профессии</a></li>
+                        <li><a href="#test">Тест</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#resources">Ресурсы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Контакты</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> hello@profiway.ru</p>
+                        <p><i class="fas fa-phone"></i> 8 (800) 123-45-67</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Технологий, 15</p>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <input type="email" class="contact-input" placeholder="Ваш email" required>
+                        <button type="submit" class="contact-btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 ProfiWay. Все права защищены.</p>
+                <p class="privacy-link"><a href="#">Политика конфиденциальности</a> | <a href="#">Условия использования</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
